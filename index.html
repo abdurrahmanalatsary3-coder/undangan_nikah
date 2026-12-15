@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="theme-color" content="#e9f0e9" />
+    <meta
+      name="description"
+      content="Undangan pernikahan Abdur Rahman & Ulfa, 2032."
+    />
+
+    <title>Abdur Rahman & Ulfa | Wedding Invitation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- MUSIC -->
+    <audio id="weddingMusic" loop>
+      <source src="assets/music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- OPENING COVER -->
+    <section class="cover" id="cover">
+      <div class="cover-overlay"></div>
+
+      <div class="cover-content">
+        <p class="eyebrow">THE WEDDING OF</p>
+
+        <div class="cover-flower">❀</div>
+
+        <h1>Abdur Rahman <span>&</span> Ulfa</h1>
+
+        <p class="cover-date">2023? No. Our beautiful beginning · 2032</p>
+
+        <div class="cover-divider">✦ ❀ ✦</div>
+
+        <p class="guest-label">Kepada Yth.</p>
+        <h2 id="guestName">Bapak/Ibu/Saudara/i</h2>
+
+        <button class="primary-btn" id="openInvitation">
+          <span>✉</span> Buka Undangan
+        </button>
+
+        <p class="cover-note">Dengan penuh rasa syukur dan bahagia</p>
+      </div>
+    </section>
+
+    <!-- MAIN WEBSITE -->
+    <div class="website" id="website">
+      <!-- NAVIGATION -->
+      <nav class="navbar">
+        <a href="#home" class="nav-logo">R <span>&</span> U</a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#couple">Mempelai</a>
+          <a href="#story">Our Story</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#event">Acara</a>
+          <a href="#rsvp">RSVP</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          ☰
+        </button>
+      </nav>
+
+      <!-- HERO -->
+      <section class="hero section" id="home">
+        <div class="hero-decoration">❀</div>
+
+        <p class="eyebrow">BISMILLAHIRRAHMANIRRAHIM</p>
+
+        <p class="arabic">
+          وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا
+          لِّتَسْكُنُوا إِلَيْهَا
+        </p>
+
+        <p class="verse">
+          "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu
+          pasangan hidup..."
+        </p>
+
+        <p class="verse-source">QS. Ar-Rum: 21</p>
+
+        <div class="hero-ornament">✧ ❀ ✧</div>
+
+        <h1 class="hero-title">
+          Abdur Rahman
+          <span>&</span>
+          Ulfa
+        </h1>
+
+        <p class="hero-subtitle">
+          Dengan memohon rahmat dan ridha Allah Subhanahu wa Ta'ala, kami
+          bermaksud menyelenggarakan pernikahan kami.
+        </p>
+
+        <div class="hero-year">2032</div>
+
+        <a href="#couple" class="scroll-link"> SCROLL TO EXPLORE ↓ </a>
+      </section>
+
+      <!-- COUNTDOWN / SAVE THE DATE -->
+      <section class="countdown-section">
+        <p class="eyebrow">SAVE THE DATE</p>
+
+        <h2>Our Special Day</h2>
+
+        <p class="section-description">
+          Sebuah awal perjalanan baru dalam ikatan yang diridhai-Nya.
+        </p>
+
+        <div class="countdown-placeholder">
+          <span>2032</span>
+          <p>InsyaAllah, di waktu terbaik menurut-Nya.</p>
+        </div>
+      </section>
+
+      <!-- COUPLE -->
+      <section class="section couple-section" id="couple">
+        <p class="eyebrow">THE BRIDE & GROOM</p>
+
+        <h2 class="section-title">Assalamu'alaikum</h2>
+
+        <p class="section-description">
+          Dengan penuh rasa syukur, kami memperkenalkan kedua mempelai yang akan
+          memulai perjalanan baru.
+        </p>
+
+        <div class="couple-grid">
+          <article class="person-card">
+            <div class="person-photo photo-placeholder">
+              <img
+                src="assets/images/rahman.jpg"
+                alt="Abdur Rahman"
+                onerror="this.style.display = 'none'"
+              />
+              <span>Groom</span>
+            </div>
+
+            <h3>Abdur Rahman</h3>
+
+            <p class="person-detail">
+              Putra dari Bapak [Nama Ayah] dan Ibu [Nama Ibu]
+            </p>
+
+            <p class="person-description">
+              Putra dari keluarga yang akan menjadi bagian dari perjalanan baru
+              ini.
+            </p>
+          </article>
+
+          <div class="couple-symbol">&</div>
+
+          <article class="person-card">
+            <div class="person-photo photo-placeholder">
+              <img
+                src="assets/images/ulfa.jpg"
+                alt="Ulfa"
+                onerror="this.style.display = 'none'"
+              />
+              <span>Bride</span>
+            </div>
+
+            <h3>Ulfa</h3>
+
+            <p class="person-detail">
+              Putri dari Bapak [Nama Ayah] dan Ibu [Nama Ibu]
+            </p>
+
+            <p class="person-description">
+              Putri yang akan menjadi pendamping dalam perjalanan kehidupan yang
+              baru.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- LOVE STORY -->
+      <section class="section story-section" id="story">
+        <p class="eyebrow">OUR JOURNEY</p>
+
+        <h2 class="section-title">A Journey of Faith</h2>
+
+        <p class="section-description">
+          Setiap perjalanan memiliki waktunya sendiri. Kami percaya bahwa apa
+          yang Allah tetapkan akan datang pada waktu terbaik.
+        </p>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot">01</div>
+            <div class="timeline-content">
+              <h3>Ta'aruf</h3>
+              <p>
+                Sebuah langkah awal untuk saling mengenal dengan niat yang baik
+                dan cara yang diridhai Allah.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot">02</div>
+            <div class="timeline-content">
+              <h3>Nadzor</h3>
+              <p>
+                Mengenal lebih jauh dengan kesungguhan, menjaga adab, serta
+                melibatkan keluarga.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot">03</div>
+            <div class="timeline-content">
+              <h3>Khitbah</h3>
+              <p>
+                Ketika niat baik semakin dikuatkan melalui keseriusan dan restu
+                keluarga.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot">04</div>
+            <div class="timeline-content">
+              <h3>Akad Nikah</h3>
+              <p>
+                InsyaAllah, sebuah awal kehidupan bersama dalam ikatan
+                pernikahan yang penuh keberkahan.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="section gallery-section" id="gallery">
+        <p class="eyebrow">OUR MEMORIES</p>
+
+        <h2 class="section-title">Beautiful Moments</h2>
+
+        <p class="section-description">
+          Beberapa momen yang akan menjadi bagian dari cerita perjalanan kami.
+        </p>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img
+              src="assets/images/couple-1.jpg"
+              alt="Our memory 1"
+              class="gallery-image"
+              onerror="this.parentElement.classList.add('empty-image')"
+            />
+            <span>01</span>
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="assets/images/couple-2.jpg"
+              alt="Our memory 2"
+              class="gallery-image"
+              onerror="this.parentElement.classList.add('empty-image')"
+            />
+            <span>02</span>
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="assets/images/couple-3.jpg"
+              alt="Our memory 3"
+              class="gallery-image"
+              onerror="this.parentElement.classList.add('empty-image')"
+            />
+            <span>03</span>
+          </div>
+        </div>
+
+        <p class="gallery-note">More memories to come...</p>
+      </section>
+
+      <!-- EVENT -->
+      <section class="section event-section" id="event">
+        <p class="eyebrow">JOIN OUR CELEBRATION</p>
+
+        <h2 class="section-title">Wedding Event</h2>
+
+        <p class="section-description">
+          Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i
+          berkenan hadir dan memberikan doa restu.
+        </p>
+
+        <div class="event-grid">
+          <article class="event-card">
+            <div class="event-icon">☾</div>
+            <h3>Akad Nikah</h3>
+
+            <p class="event-detail">Tanggal: Menyusul</p>
+            <p class="event-detail">Waktu: Menyusul</p>
+            <p class="event-detail">Tempat: Menyusul</p>
+          </article>
+
+          <article class="event-card">
+            <div class="event-icon">❀</div>
+            <h3>Walimatul 'Ursy</h3>
+
+            <p class="event-detail">Tanggal: Menyusul</p>
+            <p class="event-detail">Waktu: Menyusul</p>
+            <p class="event-detail">Tempat: Menyusul</p>
+          </article>
+        </div>
+
+        <div class="map-placeholder">
+          <span>⌖</span>
+          <p>Lokasi acara akan diinformasikan kemudian.</p>
+        </div>
+      </section>
+
+      <!-- ETIQUETTE -->
+      <section class="section etiquette-section" id="etiquette">
+        <p class="eyebrow">A GENTLE REMINDER</p>
+
+        <h2 class="section-title">Adab Menghadiri Walimah</h2>
+
+        <p class="section-description">
+          Dengan tetap menjaga adab dan keberkahan dalam menghadiri undangan.
+        </p>
+
+        <div class="etiquette-list">
+          <article class="etiquette-item">
+            <span>01</span>
+            <p>
+              Meluruskan niat dan menghadiri undangan dengan niat yang baik.
+            </p>
+          </article>
+
+          <article class="etiquette-item">
+            <span>02</span>
+            <p>Memenuhi undangan walimah selama tidak terdapat uzur syar'i.</p>
+          </article>
+
+          <article class="etiquette-item">
+            <span>03</span>
+            <p>Mendoakan keberkahan bagi kedua mempelai.</p>
+          </article>
+
+          <article class="etiquette-item">
+            <span>04</span>
+            <p>Menjaga pandangan dan batasan pergaulan.</p>
+          </article>
+
+          <article class="etiquette-item">
+            <span>05</span>
+            <p>Menghindari hal-hal yang tidak sesuai dengan syariat.</p>
+          </article>
+
+          <article class="etiquette-item">
+            <span>06</span>
+            <p>Menjaga kebersihan dan ketertiban selama acara berlangsung.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- WEDDING GIFT -->
+      <section class="section gift-section" id="gift">
+        <p class="eyebrow">WEDDING GIFT</p>
+
+        <h2 class="section-title">Tanda Kasih</h2>
+
+        <p class="section-description">
+          Doa restu merupakan hadiah terindah bagi kami. Namun apabila ingin
+          memberikan tanda kasih, dapat melalui informasi berikut.
+        </p>
+
+        <div class="gift-card">
+          <div class="gift-icon">♡</div>
+
+          <h3>Wedding Gift</h3>
+
+          <p class="gift-detail">
+            Informasi rekening akan ditambahkan kemudian.
+          </p>
+
+          <div class="account-placeholder">
+            [Nama Bank / E-Wallet]
+            <br />
+            [Nomor Rekening]
+            <br />
+            a.n. Abdur Rahman / Ulfa
+          </div>
+        </div>
+      </section>
+
+      <!-- RSVP -->
+      <section class="section rsvp-section" id="rsvp">
+        <p class="eyebrow">KINDLY RESPOND</p>
+
+        <h2 class="section-title">RSVP & Wishes</h2>
+
+        <p class="section-description">
+          Kami sangat menghargai kehadiran dan doa dari Bapak/Ibu/Saudara/i.
+        </p>
+
+        <form id="rsvpForm" class="rsvp-form">
+          <label for="guestInput">Nama</label>
+          <input
+            type="text"
+            id="guestInput"
+            placeholder="Masukkan nama Anda"
+            required
+          />
+
+          <label for="attendance">Konfirmasi Kehadiran</label>
+          <select id="attendance" required>
+            <option value="">Pilih konfirmasi</option>
+            <option value="Hadir">InsyaAllah hadir</option>
+            <option value="Tidak hadir">Mohon maaf, belum bisa hadir</option>
+          </select>
+
+          <label for="wish">Ucapan & Doa</label>
+          <textarea
+            id="wish"
+            rows="4"
+            placeholder="Tuliskan doa terbaik Anda..."
+          ></textarea>
+
+          <button type="submit" class="primary-btn">Kirim Konfirmasi</button>
+
+          <p id="rsvpMessage" class="form-message"></p>
+        </form>
+
+        <div class="wishes-container">
+          <h3>Doa dan Ucapan</h3>
+          <div id="wishesList"></div>
+        </div>
+      </section>
+
+      <!-- CLOSING -->
+      <section class="closing-section">
+        <div class="closing-decoration">❀</div>
+
+        <p class="eyebrow">ALHAMDULILLAH</p>
+
+        <h2>Jazaakumullaahu Khairan</h2>
+
+        <p>
+          Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila
+          Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.
+        </p>
+
+        <div class="closing-arabic">
+          بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي
+          خَيْرٍ
+        </div>
+
+        <p class="closing-translation">
+          Semoga Allah memberkahimu, melimpahkan keberkahan atasmu, dan
+          menyatukan kalian berdua dalam kebaikan.
+        </p>
+
+        <div class="closing-names">Abdur Rahman <span>&</span> Ulfa</div>
+
+        <div class="closing-year">2032</div>
+
+        <p class="closing-thanks">
+          Wassalamu'alaikum Warahmatullahi Wabarakatuh
+        </p>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <p>MADE WITH LOVE & DU'A</p>
+        <p>© 2032 Abdur Rahman & Ulfa</p>
+      </footer>
+
+      <!-- MUSIC BUTTON -->
+      <button
+        class="music-button"
+        id="musicButton"
+        aria-label="Putar musik"
+        title="Musik"
+      >
+        ♫
+      </button>
+
+      <!-- GALLERY MODAL -->
+      <div class="gallery-modal" id="galleryModal">
+        <button class="modal-close" id="modalClose" aria-label="Tutup foto">
+          ×
+        </button>
+        <img id="modalImage" src="" alt="Foto galeri" />
+      </div>
+    </div>
+  </body>
+</html>
