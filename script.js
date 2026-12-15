@@ -33,11 +33,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Tombol musik
   musicButton.addEventListener("click", () => {
-    if (weddingMusic.paused) {
-      weddingMusic.play();
+    if (WeddingNasheed.paused) {
+      WeddingNasheed.play();
       musicButton.classList.add("playing");
     } else {
-      weddingMusic.pause();
+      WeddingNasheed.pause();
       musicButton.classList.remove("playing");
     }
   });
