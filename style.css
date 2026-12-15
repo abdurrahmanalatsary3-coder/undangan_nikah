@@ -636,22 +636,56 @@ img {
   color: #78877b;
 }
 
-.map-placeholder {
+.map-wrapper {
   max-width: 780px;
   margin: 30px auto 0;
-  padding: 35px;
-  background: #fbfaf5;
-  border: 1px dashed #a9bda9;
-  color: var(--sage-dark);
 }
 
-.map-placeholder span {
-  font-size: 32px;
+.map-card {
+  background: var(--ivory);
+  border: 1px solid #b6c9b7;
+  padding: 35px 24px;
+  text-align: center;
+  box-shadow: 0 10px 25px #405c4d0c;
 }
 
-.map-placeholder p {
+.map-pin {
+  display: inline-block;
+  font-size: 30px;
+  color: var(--sage);
+  margin-bottom: 10px;
+}
+
+.map-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: var(--deep-green);
+}
+
+.map-address {
+  max-width: 500px;
+  margin: 12px auto 22px;
   font-size: 12px;
-  margin-top: 10px;
+  line-height: 2;
+  color: #78877b;
+}
+
+.map-link-btn {
+  display: inline-block;
+  border: 1px solid var(--sage-dark);
+  background: var(--sage-dark);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: 40px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+}
+
+.map-link-btn:hover {
+  background: var(--deep-green);
+  transform: translateY(-2px);
 }
 
 /* ETIQUETTE */
