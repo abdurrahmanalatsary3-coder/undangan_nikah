@@ -33,11 +33,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Tombol musik
   musicButton.addEventListener("click", () => {
-    if (WeddingNasheed.paused) {
-      WeddingNasheed.play();
-      musicButton.classList.add("playing");
+    if (weddingMusic.paused) {
+      weddingMusic
+        .play()
+        .then(() => {
+          musicButton.classList.add("playing");
+        })
+        .catch((error) => {
+          console.log("Musik gagal diputar:", error);
+        });
     } else {
-      WeddingNasheed.pause();
+      weddingMusic.pause();
       musicButton.classList.remove("playing");
     }
   });
